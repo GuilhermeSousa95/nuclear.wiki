@@ -1,3 +1,5 @@
+Done for the Masters Degree in Software Engineering, at Faculdade da Engenharia da Universidade do Porto. Software Evolution and Program Comprehension Course.
+
 # **Download via Queue**
 
 The issue ( which can be found at [https://github.com/nukeop/nuclear/issues/480](https://github.com/nukeop/nuclear/issues/480) ) Download song via Queue, is meant to provide a way in which a user can download a song currently selected in a queue , through the UI main context menu.
