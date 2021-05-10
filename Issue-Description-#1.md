@@ -197,5 +197,5 @@ The styling code is presented (file PlayQueue\QueueBottomBar\styles.scss) just s
 # **Submit the Fix**
 
 A pull was submitted on the project's GitHub, and at the time of the writing of the document, it still
-hasn't been merged, since after performing a rebase of the changes to the local branch, there is an external library problem, from a change that came with said rebase. In order to prevent, wrongful merging a WIP flag has been added to the title.
+hasn't been merged, since after performing a rebase of the changes to the local branch, there is an external library problem, preventing the program to start execution in the local workplace. This probably happened during the rebasing procedure. In order to prevent, wrongful merging a WIP flag has been added to the title, due to the fact that I will have to deliver my monograph alongside delivering 3 submissions for different courses until the end of May, which doesn't leave me with a lot of time to verify what was the change that broke my local workplace. 
 The pull request is found at [https://github.com/nukeop/nuclear/pull/936](https://github.com/nukeop/nuclear/pull/936)
