@@ -197,5 +197,5 @@ The styling code is presented (file PlayQueue\QueueBottomBar\styles.scss) just s
 # **Submit the Fix**
 
 A pull was submitted on the project's GitHub, and at the time of the writing of the document, it still
-hasn't been merged, nor has it received feedback.
+hasn't been merged, since after performing a rebase of the changes to the local branch, there is an external library problem, from a change that came with said rebase.
 The pull request is found at [https://github.com/nukeop/nuclear/pull/936](https://github.com/nukeop/nuclear/pull/936)
