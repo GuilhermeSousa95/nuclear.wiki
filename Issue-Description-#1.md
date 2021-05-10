@@ -198,4 +198,4 @@ The styling code is presented (file PlayQueue\QueueBottomBar\styles.scss) just s
 
 A pull was submitted on the project's GitHub, and at the time of the writing of the document, it still
 hasn't been merged, nor has it received feedback.
-The pull request is found at METER LINK AQUI
+The pull request is found at [https://github.com/nukeop/nuclear/pull/936](https://github.com/nukeop/nuclear/pull/936)
