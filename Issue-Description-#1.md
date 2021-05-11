@@ -196,12 +196,14 @@ The styling code is presented (file PlayQueue\QueueBottomBar\styles.scss) just s
 
 # **Submit the Fix**
 
-A pull was submitted on the project's GitHub, and at the time of the writing of the document, it still
-hasn't been merged, since after performing a rebase of the changes to the local branch, there is an external library problem, preventing the program to start execution in the local workplace. This probably happened during the rebasing procedure. In order to prevent, wrongful merging a WIP flag has been added to the title, due to the fact that I will have to deliver my monograph alongside delivering 3 submissions for different courses until the end of May, which doesn't leave me with a lot of time to verify what was the change that broke my local workplace.
-Edit: Given that I don't have much time to spend on verifying the origin of the error, I suggested that the PR should be closed, so that one day when I'm more available, I could open a new one, where the proposed changes where included (that consisted mainly of changing the BottomQueueBar index.js file to a TypeScript File) and hopefully at that time no errors will occur, and the PR will be merged.
-The pull request is found at [https://github.com/nukeop/nuclear/pull/936](https://github.com/nukeop/nuclear/pull/936)
+Edit 1. A pull was submitted on the project's GitHub, and at the time of the writing of the document, it still
+hasn't been merged, since after performing a rebase of the changes to the local branch, there is an external library problem, preventing the program to start execution in the local workplace. 
+Edit 1. This probably happened during the rebasing procedure. In order to prevent, wrongful merging a WIP flag has been added to the title, due to the fact that I will have to deliver my monograph alongside delivering 3 submissions for different courses until the end of May, which doesn't leave me with a lot of time to verify what was the change that broke my local workplace.
+Edit 1. Given that I don't have much time to spend on verifying the origin of the error, I suggested that the PR should be closed, so that one day when I'm more available, I could open a new one, where the proposed changes where included (that consisted mainly of changing the BottomQueueBar index.js file to a TypeScript File) and hopefully at that time no errors will occur, and the PR will be merged.
+
+**The pull request is found at [https://github.com/nukeop/nuclear/pull/936](https://github.com/nukeop/nuclear/pull/936)**
 
 
-Proof of error existance at running the npm start
+**Proof of error existence at running the npm start**
 
 ![image](https://user-images.githubusercontent.com/37588410/117750928-2b418d00-b20c-11eb-8c44-456714a54cdd.png)
