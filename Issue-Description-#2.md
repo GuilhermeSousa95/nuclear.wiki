@@ -6,11 +6,13 @@ Done for the Masters Degree in Software Engineering, at Faculdade da Engenharia 
 
 The issue ( which can be found at [https://github.com/nukeop/nuclear/issues/744](https://github.com/nukeop/nuclear/issues/744) ) Export Lyrics as PDF, is meant to provide a way in which a user can Export the Lyrics of the song being Played to PDF
 
+Normal View of Nuclear Music App showing the Lyrics of a Song but without the Export Lyrics Feature
+
+![](https://user-images.githubusercontent.com/80167168/118298957-10a33880-b4d8-11eb-8ce3-31625f56e2ab.png)
+
 # **Requirements**
 
 The Issue at hand is to make the User to be able to Export the Lyrics of a song to PDF, Users may want to be able to download and have a copy of the Lyrics to a song for reference purposes or other Reasons
-
-The suggested fix, observable in the figure below, Will have an Export Lyrics Button at the End of the Lyrics. So that When Users Feel like Exporting the Lyrics, They can click on the Export Lyrics button which will Pop up a Save Document Dialog
 
 
 The requirement listing is:
@@ -41,6 +43,7 @@ We added the Export Lyrics button to the bottom of the page after the Lyrics as 
 
 During the course of trying the implement the code using jsPDF, We discovered that jsPDF is mainly used for web pages built with HTML, Javascript and not so many documentations are available as reference for Typescript Applications usage
 
+The suggested fix, observable in the figure below, Will have an Export Lyrics Button at the End of the Lyrics. So that When Users Want to Export the Lyrics, They can click on the Export Lyrics button which will Pop up a Save Document Dialog
 To add this feature we decided to add an Export Lyrics Button that when clicked on will call the createPDF Function using the jsPDF Plugin and After 40 lines of Lyrics will continue to the next Page
 
 We had the issue of Lyrics only filling up One Page and Also the issue of Lyrics not showing properly, This was fixed by increasing the number of Lines passed so that after the current page is filled, It adds a new page and continues the lyrics on it.
@@ -66,7 +69,7 @@ Since the project uses Electron, the components are developed using the React la
 
 CODES HERE
 
-H
+
 # **Result Image**
 
 
