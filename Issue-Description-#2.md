@@ -25,9 +25,9 @@ To design the fix, it was necessary to understand how the previous flow of the L
 ![](https://user-images.githubusercontent.com/80167168/118294607-cbc8d300-b4d2-11eb-8ef4-602330caa550.png)
 
 	
-A Major requirement to fix this issue is jsPDF Plugin, This is plugin that allows Html Pages, Applications to generate and Export contents to PDF.
+A Major requirement to fix this issue is jsPDF a Third-Party Library, JSPDF is a HTML5 client-side solution for generating PDFs. This is perfect for event tickets, reports, and certificates.
 
-More details on the Plugin can be found here https://rawgit.com/MrRio/jsPDF/master/docs/index.html
+More details on the Library can be found here https://rawgit.com/MrRio/jsPDF/master/docs/index.html
 
 To Implement this fix we installed jsPDF to the application using node npm as shown below
 ![](https://user-images.githubusercontent.com/80167168/118294697-e602b100-b4d2-11eb-8ee7-926ce2cec39b.png)
@@ -44,7 +44,7 @@ We added the Export Lyrics button to the bottom of the page after the Lyrics as 
 During the course of trying the implement the code using jsPDF, We discovered that jsPDF is mainly used for web pages built with HTML, Javascript and not so many documentations are available as reference for Typescript Applications usage
 
 The suggested fix, observable in the figure below, Will have an Export Lyrics Button at the End of the Lyrics. So that When Users Want to Export the Lyrics, They can click on the Export Lyrics button which will Pop up a Save Document Dialog
-To add this feature we decided to add an Export Lyrics Button that when clicked on will call the createPDF Function using the jsPDF Plugin and After 40 lines of Lyrics will continue to the next Page
+To add this feature we decided to add an Export Lyrics Button that when clicked on will call the createPDF Function using the jsPDF Library and After 40 lines of Lyrics will continue to the next Page
 ![](https://user-images.githubusercontent.com/80167168/118298973-1567ec80-b4d8-11eb-9131-f17a09bb5f8e.png)
 
 We had the issue of Lyrics only filling up One Page and Also the issue of Lyrics not showing properly, This was fixed by increasing the number of Lines passed so that after the current page is filled, It adds a new page and continues the lyrics on it.
@@ -62,17 +62,45 @@ We also Added a Feature to Auto-generate the Artist name and Track name to save 
 
 * nuclear\packages\app\app\LyricsView\styles.scss  - The scss file, where we styled the Export Lyrics Button we added
 
-* nuclear\packages\app\app\package.json - The JSON that where we added the jsPDF Dependencies to allow the plugin function
+* nuclear\packages\app\app\package.json - The JSON that where we added the jsPDF Dependencies to allow the Library to function
 
 # **Source of the Fix**
 
-Since the project uses Electron, the components are developed using the React language. For the LyricsView/index.tsx file (Parent Component) only one change is performed:
+Since the project uses Electron, the components are developed using the React language. For the LyricsView/index.tsx file (Parent Component) only one change is performed
+
+jsPDF can be imported just like any other 3rd party library, It is imported to our code as shown here
 
 ```javascript
 import { jsPDF} from 'jspdf';
 ```
+Then we created a typescript function {createPDF}, This function will be invoked after clicking the Export Lyrics button. We decided that an exported lyrics should have an Heading so we set the Font Size for the text to 25 and also set the font to be bold.
+It appends the Name of the Artist and Track Name and Prints it as the header
 
+```typescript
+function createPDF () {
+    let pdf = new jsPDF();
 
+    let margins =  {
+      top: 9,
+      left: 10
+    };
+    
+    // Print Headers
+    let name = track.name
+    let artist = track.artist
+    pdf.setFontSize(25);
+    pdf.setFont('times', 'bold')
+  
+    pdf.text(name + " - " + artist, margins.left, margins.top);
+    
+    // To Export the Lyrics
+    let lyrics = lyricsStr;
+    let lyricsOfThePage = "";
+	  let nbrLineBreak = 0;
+    pdf.setFont("Calibri", "Bold");
+    pdf.setFontSize(16);
+
+```
 
 CODES HERE
 
