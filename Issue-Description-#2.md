@@ -45,6 +45,7 @@ During the course of trying the implement the code using jsPDF, We discovered th
 
 The suggested fix, observable in the figure below, Will have an Export Lyrics Button at the End of the Lyrics. So that When Users Want to Export the Lyrics, They can click on the Export Lyrics button which will Pop up a Save Document Dialog
 To add this feature we decided to add an Export Lyrics Button that when clicked on will call the createPDF Function using the jsPDF Plugin and After 40 lines of Lyrics will continue to the next Page
+![](https://user-images.githubusercontent.com/80167168/118298973-1567ec80-b4d8-11eb-9131-f17a09bb5f8e.png)
 
 We had the issue of Lyrics only filling up One Page and Also the issue of Lyrics not showing properly, This was fixed by increasing the number of Lines passed so that after the current page is filled, It adds a new page and continues the lyrics on it.
 The issue of the Exported PDF file adding an extra empty page also came up and we fixed by Deleting the empty page if Lyrics is empty.
@@ -72,7 +73,11 @@ CODES HERE
 
 # **Result Image**
 
+Image Showing the Export Lyrics Button we added:
+![](https://user-images.githubusercontent.com/80167168/118298976-16991980-b4d8-11eb-9219-06f3e9cb8be0.png)
 
+Image Showing Save File Dialog that Pops Up when User Clicks on the Export Lyrics Button
+![](https://user-images.githubusercontent.com/80167168/118298978-1731b000-b4d8-11eb-8dd2-9a775d179eeb.png)
 
 # **Submit the Fix**
 
