@@ -20,6 +20,8 @@ Export Lyrics as PDF
 # **Design Of The Fix**
 
 To design the fix, it was necessary to understand how the previous flow of the Lyrics Feature Works. Given that it was only possible to View the Lyrics and the Export Lyrics Feature was not included.
+
+https://user-images.githubusercontent.com/80167168/118294607-cbc8d300-b4d2-11eb-8ef4-602330caa550.png
 	
 A Major requirement to fix this issue is jsPDF Plugin, This is plugin that allows Html Pages, Applications to generate and Export contents to PDF.
 
@@ -27,10 +29,11 @@ More details on the Plugin can be found here https://rawgit.com/MrRio/jsPDF/mast
 
 To Implement this fix we installed jsPDF to the application using node npm as shown below
 
--------NPM IMAGE JSPDF HERE----------
+https://user-images.githubusercontent.com/80167168/118294697-e602b100-b4d2-11eb-8ee7-926ce2cec39b.png
 
 Also here is a Usage Screenshot of jsPDF on how to implement it
 
+https://user-images.githubusercontent.com/80167168/118294703-e69b4780-b4d2-11eb-94a9-7a2c64040bb7.png
 
 Nuclear App is divided in to several packages and files namely, actions, components, constants, selectors, store and so on. 
 It was concluded that the Fix will be done on the LyricsView component and that the button till be added at the end of the Lyrics.
