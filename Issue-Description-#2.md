@@ -1,3 +1,5 @@
+**WORK IN PROGRESS**
+
 Done for the Masters Degree in Software Engineering, at Faculdade da Engenharia da Universidade do Porto. Software Evolution and Program Comprehension Course.
 
 # **Export Lyrics as PDF**
@@ -51,8 +53,9 @@ We also Added a Feature to Auto-generate the Artist name and Track name to save 
 
 * nuclear\packages\app\app\components\LyricsView\index.tsx - jsPDF was imported and a createPDF function was created to handle the Fix
 
+* nuclear\packages\app\app\LyricsView\styles.scss  - The scss file, where we styled the Export Lyrics Button we added
 
-* nuclear\packages\app\app\package.json - The scss file, where we styled the Export Lyrics Button we added
+* nuclear\packages\app\app\package.json - The JSON that where we added the jsPDF Dependencies to allow the plugin function
 
 # **Source of the Fix**
 
