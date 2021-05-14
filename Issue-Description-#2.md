@@ -68,7 +68,16 @@ We also Added a Feature to Auto-generate the Artist name and Track name to save 
 
 Since the project uses Electron, the components are developed using the React language. For the LyricsView/index.tsx file (Parent Component) only one change is performed:
 
+```javascript
+import { jsPDF} from 'jspdf';
+```
+
+
+
 CODES HERE
+
+
+
 
 
 # **Result Image**
