@@ -101,11 +101,82 @@ function createPDF () {
     pdf.setFontSize(16);
 
 ```
+To solve the issues we faced Like:
+The function only generating a page with incomplete Lyrics
+The function generating an extra page with empty content and other page and margin errors we fixed it by adding the following code
+
+```typescript
+
+// To Export the Lyrics
+    let lyrics = lyricsStr;
+    let lyricsOfThePage = "";
+	  let nbrLineBreak = 0;
+    pdf.setFont("Calibri", "Bold");
+    pdf.setFontSize(16);
+	  
+	  for(let i = 0; i < lyrics.length; i++){
+		  lyricsOfThePage += lyrics[i];
+		  
+		  //At the end of each line, increase the number of line passed
+		  if(lyrics[i] == '\n'){
+			  nbrLineBreak++;
+		  }
+		  
+		  //When 40 lines are passed
+		  //Add the lyrics en the current page, add a new page and continue the lyrics on it
+		  //Resets to default values of nbrLineBreak and lyricsOfThePage
+		  if(nbrLineBreak == 40){
+			  pdf.text(lyricsOfThePage, margins.left, margins.top+10);
+			  pdf.addPage();
+			  nbrLineBreak = 0;
+			  lyricsOfThePage = "";
+		  }
+	  }
+    //If after the loop, lyricsOfThePage is empty, delete the last page added which is empty
+	  //Else add the last part of the lyrics
+	  if(lyricsOfThePage == ""){
+		  pdf.deletePage(pdf.internal.getNumberOfPages());
+	  }
+	  else{
+		  pdf.text(lyricsOfThePage, margins.left, margins.top+10);
+	  }
+
+    return  pdf.save(name + "_" + artist +"_Lyrics.pdf");
+  
+  }
+};
+export default LyricsView;
+
+```
+
+The code above ensures that:
+At the end of each line, the number of line passed is increased
+When 40 lines of lyrics is passed, It adds a New Page and continues the lyrics on that new Page
+
 
 CODES HERE
+The styling code for the Export Button is presented (file LyricsView\styles.scss) just so it is better understood how the fix was approached graphically:
 
+```css
+.export_button {
+    display: flex;
+  justify-content: center;
+  align-items: center;
+    color: white;
+    background: transparent;
+    padding: 0.375rem 2.5rem;
+    border-radius: 1.5rem;
+    display: inline-block;
+    margin-left: 10rem;
+    box-shadow: 0px 5px 5px 0px rgba(0, 0, 0, 0.18),
+    0px 5px 20px 0px rgba(0, 0, 0, 0.09);
 
-
+    &:hover {
+      
+      background: plum;
+    }
+  }
+```css
 
 
 # **Result Image**
@@ -118,6 +189,6 @@ Image Showing Save File Dialog that Pops Up when User Clicks on the Export Lyric
 
 # **Submit the Fix**
 
-**The pull request is found at [https://github.com/nukeop/nuclear/pull/9--](https://github.com/nukeop/nuclear/pull/9--)**
+**The pull request is found at [https://github.com/nukeop/nuclear/pull/943](https://github.com/nukeop/nuclear/pull/943)**
 
 
