@@ -187,6 +187,9 @@ Image Showing the Export Lyrics Button we added:
 Image Showing Save File Dialog that Pops Up when User Clicks on the Export Lyrics Button
 ![](https://user-images.githubusercontent.com/80167168/118298978-1731b000-b4d8-11eb-8dd2-9a775d179eeb.png)
 
+This Image shows the resulting output PDF file of the lyrics we exported 
+![](https://user-images.githubusercontent.com/80167168/118344032-11fa5280-b524-11eb-833f-2cbda69cc237.png)
+
 # **Submit the Fix**
 
 **The pull request is found at [https://github.com/nukeop/nuclear/pull/943](https://github.com/nukeop/nuclear/pull/943)**
