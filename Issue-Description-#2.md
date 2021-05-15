@@ -176,7 +176,7 @@ The styling code for the Export Button is presented (file LyricsView\styles.scss
       background: plum;
     }
   }
-```css
+```
 
 
 # **Result Image**
