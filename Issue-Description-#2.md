@@ -1,4 +1,4 @@
-**WORK IN PROGRESS**
+
 
 Done for the Masters Degree in Software Engineering, at Faculdade da Engenharia da Universidade do Porto. Software Evolution and Program Comprehension Course.
 
